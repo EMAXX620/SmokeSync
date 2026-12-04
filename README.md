@@ -2,6 +2,7 @@
 
 One Android app for Char-Griller's connected smokers. It replaces the two original apps:
 
+
 | Grill | Original app it replaces |
 |---|---|
 | **Gravity 980** | Char-Griller Gravity 1.0.2 |
@@ -15,6 +16,83 @@ It has no cloud, account, ads or tracking. Everything stays between your phone a
 > SmokeSync is an independent project. It is not made by, affiliated with, or endorsed by Char-Griller.
 
 ---
+
+<p align="center">
+  <img width="120" alt="SmokeSync icon" src="https://github.com/user-attachments/assets/7e47ac00-ba22-48e9-8305-55ac9754985d" />
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/bcb051a3-b6b5-4a39-9188-67a5e02e385d">
+        <img width="180" alt="Empty list" src="https://github.com/user-attachments/assets/bcb051a3-b6b5-4a39-9188-67a5e02e385d" />
+      </a>
+      <br><b>First launch</b><br>
+      <sub>Start here: power on a grill, stand nearby and tap + Add grill</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/65eff232-9796-4f83-a789-d63317e14d24">
+        <img width="180" alt="Grills found" src="https://github.com/user-attachments/assets/65eff232-9796-4f83-a789-d63317e14d24" />
+      </a>
+      <br><b>Add a grill</b><br>
+      <sub>Nearby grills found over Bluetooth; tap one to add it</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/795d1250-086f-45f5-bc8c-1b73ed0e9754">
+        <img width="180" alt="Grills" src="https://github.com/user-attachments/assets/795d1250-086f-45f5-bc8c-1b73ed0e9754" />
+      </a>
+      <br><b>Grills</b><br>
+      <sub>Gravity 980 and Auto Kamado side by side: live temps, probes, damper and controls</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/f6cc7245-1fea-4ea1-911e-a211c1e5153d">
+        <img width="180" alt="Cook logs" src="https://github.com/user-attachments/assets/f6cc7245-1fea-4ea1-911e-a211c1e5153d" />
+      </a>
+      <br><b>Cook logs</b><br>
+      <sub>Every cook is saved automatically, with an optional description</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/308efb42-101a-4183-baf1-de3d1fdace30">
+        <img width="180" alt="Cook chart" src="https://github.com/user-attachments/assets/308efb42-101a-4183-baf1-de3d1fdace30" />
+      </a>
+      <br><b>Cook chart</b><br>
+      <sub>Grill, set temp and both probes over time, with a readings table and CSV sharing</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/f777a724-606b-4cec-bba4-4a209407b61c">
+        <img width="180" alt="Wood Guide" src="https://github.com/user-attachments/assets/f777a724-606b-4cec-bba4-4a209407b61c" />
+      </a>
+      <br><b>Wood Guide</b><br>
+      <sub>Which smoking woods pair best with each food</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/user-attachments/assets/5f001954-d180-455e-84cd-b779c6d303eb">
+        <img width="180" alt="Smoke Temp and Time" src="https://github.com/user-attachments/assets/5f001954-d180-455e-84cd-b779c6d303eb" />
+      </a>
+      <br><b>Smoke Temp &amp; Time</b><br>
+      <sub>Smoker temp, cook time and done temp by cut, in °F or °C</sub>
+    </td>
+    <td></td>
+  </tr>
+</table>
+
+### Notifications
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/aeb3c6fb-cf2f-48f2-91c0-2b8c2567bf9f">
+    <img width="420" alt="Collapsed notification" src="https://github.com/user-attachments/assets/aeb3c6fb-cf2f-48f2-91c0-2b8c2567bf9f" />
+  </a>
+  <br><sub><b>Collapsed:</b> first grill's temps at a glance</sub>
+  <br><br>
+  <a href="https://github.com/user-attachments/assets/ef8a00c7-0f1f-48e7-81e2-a226fdff1c74">
+    <img width="420" alt="Expanded notification" src="https://github.com/user-attachments/assets/ef8a00c7-0f1f-48e7-81e2-a226fdff1c74" />
+  </a>
+  <br><sub><b>Expanded:</b> every grill in bold with its probes, plus a Close button</sub>
+</p>
 
 ## Features
 
