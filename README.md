@@ -1,3 +1,5 @@
+This page is a WIP with some outdated screenshots!!
+
 # SmokeSync
 
 One Android app for Char-Griller's connected smokers. It replaces the two original apps:
