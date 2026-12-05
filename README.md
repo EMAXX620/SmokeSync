@@ -115,19 +115,37 @@ It has no cloud, account, ads or tracking. Everything stays between your phone a
 
 ## Requirements
 
-- Android 13 or newer (developed and tested on Android 17)
+- **SmokeSync.apk:** Android 13 or newer (developed and tested on Android 17)
+- **SmokeSync-Legacy.apk:** Android 7.0 to 12, for older phones and tablets
 - Bluetooth LE. The grill's Wi-Fi only joins **2.4 GHz** networks.
+
+### Which APK?
+
+| | SmokeSync | SmokeSync Legacy |
+|---|---|---|
+| File | `SmokeSync.apk` | `SmokeSync-Legacy.apk` |
+| Android | 13 and newer | 7.0 and newer |
+| App name on the phone | SmokeSync | **SmokeSync Legacy** |
+| Package ID | `com.grillhub.app` | `com.grillhub.app.legacy` |
+| Version shown | e.g. `1.8` | e.g. `1.8-legacy` |
+
+Both have the same features. Because their package IDs differ, they are separate apps: both can be installed on one phone,
+and each keeps its own grills and cook logs. On Android 13 and newer, use the regular SmokeSync.
+
+**Legacy notes (Android 7 to 11):** Android grants Bluetooth scanning through the **Location** permission on these versions, so
+SmokeSync Legacy asks for Location, and **Location must be switched on** while adding a grill. Android 12 uses the
+*Nearby devices* permission like the regular app.
 
 ## Install
 
 1. Uninstall or force-stop the original Char-Griller apps. The controller accepts only one Bluetooth connection at a time.
-2. Copy `SmokeSync.apk` to the phone and open it. Allow "Install unknown apps" for your file manager when Android asks.
-3. Open SmokeSync and allow **Nearby devices** and **Notifications**.
+2. Copy `SmokeSync.apk` (or `SmokeSync-Legacy.apk` on Android 7–12) to the phone and open it. Allow "Install unknown apps"
+   for your file manager when Android asks.
+3. Open SmokeSync and allow **Nearby devices** (or **Location** on Android 7–11) and **Notifications**.
 4. Power on a grill, stand next to it, tap **+ Add grill**, then tap it in the list. Repeat for each grill.
 5. On each grill's card, tap **Wi-Fi setup**, pick your network and enter the password.
 
-Updates install over the existing app and keep your grills, settings and cook logs, as long as they are signed with the same key
-(see [Signing](#signing)).
+Updates install over the existing app and keep your grills, settings and cook logs.
 
 ### If the install is blocked
 
@@ -215,7 +233,7 @@ connection, they could show nothing even though the grill was sending data.
 
 **Also worth knowing:** both apps bundle Tencent's *Bugly* crash-reporting SDK. They also request permissions they don't need
 for a grill, such as `READ_PHONE_STATE`, `READ_LOGS` and `ACCESS_MEDIA_LOCATION`. SmokeSync has no third-party SDKs and only
-asks for Nearby devices and Notifications.
+asks for Nearby devices (Location on Android 7–11) and Notifications.
 
 **How SmokeSync handles these points:**
 - It targets Android 15 with the modern Bluetooth permissions.
@@ -259,6 +277,7 @@ D-4 from 455°F, D-5 from 555°F. The ranges are editable in the app.
 
 ## Version history
 
+- **1.8** **SmokeSync Legacy** for Android 7.0+ (separate APK and package, `com.grillhub.app.legacy`).
 - **1.7** Safety limits on grill temp (200–700°F), probe targets and timer, matching the original apps; install troubleshooting in this README.
 - **1.6.2** °F / °C toggle on Smoke Temp & Time.
 - **1.6.1** Wood Guide wording.
