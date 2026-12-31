@@ -104,14 +104,17 @@ It has no cloud, account, ads or tracking. Everything stays between your phone a
 - **Gravity 980:** Fan Boost
 - °F / °C switching and shut down (power-on is only possible at the controller, for safety, the same as the original apps)
 - Wi-Fi setup for each grill over Bluetooth
-- Background monitoring with a status notification showing each grill's temps and probes
+- Mini graph of the cook in progress on each grill card (tap it for the full cook log)
+- Background monitoring with a status notification showing the temps and probes of each grill in use
+  (grills that are off or offline are left out)
 - Alerts: probe target reached, grill up to temp, temperature dropping (fuel running out), timer done,
   error codes (ErP / ErF / ErH, hopper door), door open, connection lost
 - **Cook log:** a reading every 30 seconds while a grill is on, with a chart, a readings table (1 / 5 / 10 min),
-  a description per cook (e.g. "Brisket") and CSV sharing
+  a description per cook (e.g. "Brisket") and CSV sharing. Quick power on/off blips under 10 minutes are hidden.
 - **Wood Guide** and **Smoke Temp & Time** reference charts (with a °F / °C toggle)
 - Reorder grills, rename them, or hide one from the notification for the current session
 - Safety limits on every temperature you can send (see [Safety limits](#safety-limits))
+- Version and update check at the bottom of the main screen: shows when a newer release is on GitHub (tap to open it)
 
 ## Requirements
 
@@ -127,7 +130,7 @@ It has no cloud, account, ads or tracking. Everything stays between your phone a
 | Android | 13 and newer | 7.0 and newer |
 | App name on the phone | SmokeSync | **SmokeSync Legacy** |
 | Package ID | `com.grillhub.app` | `com.grillhub.app.legacy` |
-| Version shown | e.g. `1.8` | e.g. `1.8-legacy` |
+| Version shown | e.g. `1.11` | e.g. `1.11-legacy` |
 
 Both have the same features. Because their package IDs differ, they are separate apps: both can be installed on one phone,
 and each keeps its own grills and cook logs. On Android 13 and newer, use the regular SmokeSync.
@@ -277,6 +280,9 @@ D-4 from 455°F, D-5 from 555°F. The ranges are editable in the app.
 
 ## Version history
 
+- **1.11** Mini graph of the current cook on each grill card; version and update check at the bottom of the main screen;
+  the notification lists only the grills in use; cooks shorter than 10 minutes are hidden from the cook log;
+  the Gravity 980 door warning reads "Hopper lid or ash door open".
 - **1.8** **SmokeSync Legacy** for Android 7.0+ (separate APK and package, `com.grillhub.app.legacy`).
 - **1.7** Safety limits on grill temp (200–700°F), probe targets and timer, matching the original apps; install troubleshooting in this README.
 - **1.6.2** °F / °C toggle on Smoke Temp & Time.
